@@ -1,0 +1,66 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  min-height: 100vh;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 70px;
+}
+
+.halaman {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 420px;
+  padding: 0 20px;
+}
+
+.ikon { width: 100px; margin-bottom: 40px; }
+
+.kolom-kode {
+  width: 100%;
+  max-width: 265px;
+  height: 52px;
+  border: none;
+  outline: none;
+  border-radius: 26px;
+  background: #fff;
+  color: #333;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 30px;
+}
+.kolom-kode::placeholder { color: #777; }
+.kolom-kode.salah { animation: getar .4s; box-shadow: 0 0 0 3px #ff3b30; }
+
+.pesan {
+  min-height: 20px;
+  margin: 8px 0;
+  color: #ff3b30;
+  font-family: sans-serif;
+  font-size: 14px;
+}
+
+.tombol {
+  width: 120px;
+  height: 40px;
+  border: none;
+  border-radius: 14px;
+  background: #00aaff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: opacity .2s, transform .1s;
+}
+.tombol:hover:not(:disabled) { transform: scale(1.05); }
+.tombol:disabled { opacity: .3; cursor: not-allowed; }
+
+@keyframes getar {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
